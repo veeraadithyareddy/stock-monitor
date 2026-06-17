@@ -1,0 +1,7 @@
+com\stockmonitor\service\StockMarketService.class
+com\stockmonitor\config\SecurityConfig.class
+com\stockmonitor\config\WebSocketConfig.class
+com\stockmonitor\StockMonitorApplication.class
+com\stockmonitor\controller\StockController.class
+com\stockmonitor\model\Stock.class
+com\stockmonitor\service\StockBroadcastService.class
